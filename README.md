@@ -24,7 +24,7 @@ I've recently moved to AI-assisted development, and I'm still not sure whether i
 - **Heaven:** what used to take a week now takes an evening. The AI has read more documentation than I ever will, and it never sighs when I ask a stupid question.
 - **Hell:** the same AI can be confidently wrong in three languages at once, and "it works on my machine" now has a co-author.
 
-My rule: the AI writes the boilerplate, I own the decisions, and the tests decide who was right.
+Working with AI is like managing a brilliant colleague who needs adult supervision — you give them the task, then check everything they touched.
 
 ## Contact
 
