@@ -2,11 +2,11 @@
 
 **I solve problems, finish tasks, and use the tool the job actually needs.**
 
-The code I publish is usually **Python automation** — scraping, file processing, Excel reports, Telegram bots — or **C#/.NET backend** — ASP.NET Core, EF Core, PostgreSQL, Redis, Docker. I like taking a manual process that eats hours and turning it into a script that runs in seconds.
+The code I publish is usually **Python automation** — scraping, file processing, reporting, Telegram bots — or **C#/.NET backend** — ASP.NET Core, EF Core, PostgreSQL, Redis, Docker. I like taking a manual process that eats hours and turning it into a script that runs in seconds.
 
 ## Selected work
 
-- **[aec-project-audit](https://github.com/IKonrad98/aec-project-audit)** — offline Python CLI (synthetic demo) that checks project folders, flags missing or stale documents, and writes an Excel report.
+- **[aec-project-audit](https://github.com/IKonrad98/aec-project-audit)** — offline Python CLI (synthetic demo) that checks project folders, flags missing or stale documents, and writes a report.
 - **[ProductManagementAPI](https://github.com/IKonrad98/ProductManagementAPI)** — ASP.NET Core 8 API with Redis caching, MinIO storage, PostgreSQL, Prometheus metrics and Docker Compose.
 - **[ToDoList](https://github.com/IKonrad98/ToDoList)** — ASP.NET Core 8 API with JWT authentication, refresh tokens and EF Core.
 - **[ask_bot](https://github.com/IKonrad98/ask_bot)** — Python Telegram bot with JSON question banks and three game modes.
