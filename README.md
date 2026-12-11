@@ -17,6 +17,8 @@ Python · Pandas · SQL · C#/.NET · ASP.NET Core · EF Core · PostgreSQL · R
 
 ## Vibe coding: heaven and hell
 
+**Is it a good thing? Yes and no — mostly yes on Monday, mostly no on Friday.**
+
 I've recently moved to AI-assisted development, and I'm still not sure whether it's a superpower or a diagnosis.
 
 - **Heaven:** what used to take a week now takes an evening. The AI has read more documentation than I ever will, and it never sighs when I ask a stupid question.
