@@ -24,7 +24,7 @@ I've recently moved to AI-assisted development, and I'm still not sure whether i
 - **Heaven:** what used to take a week now takes an evening. The AI has read more documentation than I ever will, and it never sighs when I ask a stupid question.
 - **Hell:** the same AI can be confidently wrong in three languages at once, and "it works on my machine" now has a co-author.
 
-Working with AI is like managing a brilliant colleague who needs adult supervision — you give them the task, then check everything they touched.
+AI needs supervision. The funny part: lately it's supervised by other AI — agents checking agents, who check the agents checking agents. It's agents all the way down, until a human has to confirm that the whole chain actually works.
 
 ## Contact
 
